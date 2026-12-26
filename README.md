@@ -1,10 +1,24 @@
 # Worktree Workbench
 
-Every git worktree in one IntelliJ tool window — branch, path, dirty counts, and ahead/behind — with a free core and a one-time Pro license.
+**Every git worktree in one IntelliJ tool window** — branch, path, dirty counts, and ahead/behind — plus one-click Claude Code and Codex terminals scoped to a worktree (Pro).
 
-![Worktree Workbench tool window listing a main worktree and linked worktrees](assets/01-workbench-overview.png)
+[![Release](https://img.shields.io/github/v/release/hakuitachi/worktree-workbench?label=release&color=2E7D57)](https://github.com/hakuitachi/worktree-workbench/releases/latest)
+[![IDEs](https://img.shields.io/badge/IntelliJ%20IDEA%20%C2%B7%20PyCharm-2024.2%2B-1F4A36)](https://jetbrains-workbench.vercel.app/worktree-workbench/)
+[![Pro](https://img.shields.io/badge/Pro-%2429%20one--time-F0C14A)](https://www.creem.io/payment/prod_4NhPAhmVzo1Cr5J1MEPYFx)
+
+![Worktree Workbench demo: worktree list with branch and dirty status, creating a feature worktree, a Claude Code terminal scoped to it, and the safe-remove check](assets/demo.gif)
+
+<p align="center">
+  <a href="https://github.com/hakuitachi/worktree-workbench/releases/download/v0.2.0/worktree-workbench-0.2.0.zip"><b>⬇ Download Free Core (v0.2.0 ZIP)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.creem.io/payment/prod_4NhPAhmVzo1Cr5J1MEPYFx"><b>★ Upgrade to Pro — $29 one-time</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://jetbrains-workbench.vercel.app/"><b>🌐 Official Website</b></a>
+</p>
 
 Worktree Workbench is a plugin for IntelliJ IDEA, PyCharm, and other IntelliJ-based IDEs, version 2024.2 and newer. It reads local git state. It does not include telemetry.
+
+The demo is an illustration of the workflow. Creating worktrees and agent terminals are Pro features; the list, opening a worktree, safe removal, and the read-only inspector are in the free core.
 
 ## Free core and Pro
 
@@ -26,7 +40,7 @@ Product page: [https://jetbrains-workbench.vercel.app/worktree-workbench/](https
 
 ## Install Plugin from Disk
 
-1. Download `worktree-workbench-0.2.0.zip` from the [latest release](https://github.com/hakuitachi/worktree-workbench/releases/latest). Do not unpack the zip.
+1. Download [`worktree-workbench-0.2.0.zip`](https://github.com/hakuitachi/worktree-workbench/releases/download/v0.2.0/worktree-workbench-0.2.0.zip) from the [v0.2.0 release](https://github.com/hakuitachi/worktree-workbench/releases/tag/v0.2.0). Do not unpack the zip.
 2. Open **Settings** (on macOS, **Preferences**) and go to **Plugins**.
 3. Click the gear icon, choose **Install Plugin from Disk…**, and select the zip.
 4. Restart the IDE when prompted.
@@ -43,6 +57,8 @@ Activate Pro under **Settings → Tools → Worktree Workbench Pro License**. Yo
 
 ## Preview
 
+![Worktree Workbench tool window listing a main worktree and linked worktrees](assets/01-workbench-overview.png)
+
 ![Strict validation, safe removal, and the read-only status inspector](assets/02-safety-and-workflow.png)
 
 ![Local git architecture of Worktree Workbench](assets/03-architecture-local-first.png)
@@ -51,6 +67,7 @@ Git commands stay local. In 0.2.0, the only network calls are Pro license activa
 
 ## Also
 
-- [Sheet Bench](https://jetbrains-workbench.vercel.app/sheet-bench/) — Excel `.xlsx` and `.xlsm` workbooks in the IDE.
+- [Sheet Bench](https://github.com/hakuitachi/sheet-bench) — Excel `.xlsx` and `.xlsm` workbooks in the IDE. [Product page](https://jetbrains-workbench.vercel.app/sheet-bench/).
+- [Official Website](https://jetbrains-workbench.vercel.app/)
 - [LabBench Index](https://labbench-index.vercel.app)
 - [Draft & Ledger](https://draftledger.store)
