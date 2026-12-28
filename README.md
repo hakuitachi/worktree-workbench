@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 # Worktree Workbench
 
 **Every git worktree in one IntelliJ tool window** — branch, path, dirty counts, and ahead/behind — plus one-click Claude Code and Codex terminals scoped to a worktree (Pro).
